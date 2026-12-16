@@ -1,193 +1,111 @@
+ <!-- Profile README for sathyanarayananpremkumar -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=297&text=Sathya%20Narayanan%20P&section=header&reversal=true&desc=JAVA-DOC%20|%20FULL%2-STACK%20|%20PROBLEM%20SOLVING&fontAlign=51&fontAlignY=39" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:6B8DD6&height=200&section=header&text=Sathya%20Narayanan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=16" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Master+Application+Developer;Object+Oriented+Programming+Mastery" alt="Typing SVG" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B7CF6&center=true&vCenter=true&width=650&lines=Hey+there!+Welcome+to+my+GitHub+%F0%9F%91%8B;Building+ideas+into+real+applications;Learning+Java+and+Backend+Development;Always+exploring+something+new+%F0%9F%9A%80" alt="Typing SVG" />
 
 </div>
 
+## 👨‍💻 About Me
+
+Hi! I'm **Sathya Narayanan**, a Computer Science and Engineering student passionate about building software and solving real-world problems.
+
+- 🎓 Computer Science & Engineering student.
+- 💻 Interested in Java, Backend Development and Full Stack Development.
+- 🌱 Currently strengthening my DSA and Java fundamentals.
+- 🚀 Exploring Spring Boot and software engineering.
+- 🧠 I enjoy learning how things work, not just making them work.
+- 🎯 Working towards becoming a better problem solver and software developer.
+
+> "Learn continuously. Build consistently. Improve relentlessly."
+
+## 🛠️ Tech Stack
+
 <div align="center">
 
-  
-![Profile Views](https://komarev.com/ghpvc/?username=sathyanarayananpremkumar&color=8B5CF6&style=for-the-badge&label=Profile+Views)
-![GitHub followers](https://img.shields.io/github/followers/sathyanarayananpremkumar?style=for-the-badge&logo=github&color=8B5CF6&labelColor=000000)
-![GitHub User's stars](https://img.shields.io/github/stars/sathyanarayananpremkumar?style=for-the-badge&logo=github&color=8B5CF6&labelColor=000000)
+### Languages
+<img src="https://skillicons.dev/icons?i=java,js,html,css" />
+
+### Frameworks & Tools
+<img src="https://skillicons.dev/icons?i=spring,bootstrap,git,github,vscode,mysql" />
 
 </div>
 
-<div align="center">
+## 🚀 Featured Projects
 
-"Growing as a developer by learning JavaScript, React, while honing data-structures and algorithm skills using C,C++ and Java."
+### 1. 💰 Budget Planner
+A personal finance management application designed to help users track expenses and manage their budgets.
 
-</div>  
+**Tech:** JavaScript / Web Technologies
 
+[View Project →](https://github.com/sathyanarayananpremkumar/BUDGET-PLANNER)
 
+### 2. 🅿️ Parking Lot Management System
+A Java-based project focused on managing parking slots and organizing vehicle parking operations.
 
+**Tech:** Java
 
+[Explore my repositories →](https://github.com/sathyanarayananpremkumar?tab=repositories)
 
+### 3. ✅ Todo List Application
+A task management application built while exploring backend development and Spring Boot.
 
-##  Technical Skills  
+**Tech:** Java, Spring Boot
 
-<table align="center" width="100%">
-  <tr>
-    <th align="left">Programming Languages</th>
-    <td>
-      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-      <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-    </td>
-  </tr>
+[Explore my repositories →](https://github.com/sathyanarayananpremkumar?tab=repositories)
 
-  <tr>
-    <th align="left">Frontend Development</th>
-    <td>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />      
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-    </td>
-  </tr>
-
-  <tr>
-    <th align="left">Backend & Frameworks</th>
-    <td>
-      <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white" />  
-    </td>
-  </tr>
-
-  <tr>
-    <th align="left">Databases & Tools</th>
-    <td>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-      <img src="https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-    </td>
-  </tr>
-</table>
-
-<br>
-
-## Featured Projects  
-
-<table align="center" width="100%">
-  <tr>
-    <th>Project</th>
-    <th>Description</th>
-    <th>Tech Stack</th>
-    <th>Link</th>
-  </tr>
-
-
-  <tr>
-    <td><b>EXPENSE TRACKER</b><br><i>Financial Management System</i></td>
-    <td>
-      A comprehensive expense tracker application built with Maven, featuring SQL database integration for efficient financial tracking and money management.
-    </td>
-    <td>
-      Java • Maven • 
-    </td>
-    <td>
-      sooon
-    </td>
-  </tr>
-</table>
-
-
-##  DSA & Problem Solving Achievements
-
-###  **600+ Problems Solved Across Platforms**
-
-| Platform | Problems Solved | Max Rating |
-|----------|----------------|------------|
-| **LeetCode** | 100+ | 1404 |
-| **CodeChef** | 500+ | 1341 |
-
-##  GitHub Analytics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sathyanarayananpremkumar&show_icons=true&theme=dark&hide_border=true&count_private=true&bg_color=0D1117&title_color=8B5CF6&text_color=FFFFFF&icon_color=8B5CF6&ring_color=8B5CF6&border_color=8B5CF6" alt="GitHub Stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sathyanarayananpremkumar&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=FFFFFF&border_color=8B5CF6" alt="Top Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sathyanarayananpremkumar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sathyanarayananpremkumar&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=sathyanarayananpremkumar&theme=tokyonight&hide_border=true" />
 
 </div>
 
+## 📈 Contribution Graph
+
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sathyanarayananpremkumar&theme=dark&hide_border=true&background=0D1117&stroke=8B5CF6&ring=8B5CF6&fire=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B5CF6&sideLabels=8B5CF6&dates=FFFFFF" alt="GitHub Streak" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sathyanarayananpremkumar&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
-<div align="center">
+## 🏆 Certifications
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sathyanarayananpremkumar&theme=react-dark&hide_border=true&bg_color=0D1117&color=8B5CF6&line=8B5CF6&point=FFFFFF&area=true&area_color=8B5CF6&title_color=8B5CF6" alt="Activity Graph" />
+- NVIDIA – Fundamentals of Deep Learning
+- Cisco – Introduction to Data Science
+- Cisco – Introduction to Cybersecurity
 
-</div>
+## 🥇 Achievements
 
-<div align="center">
+- 🏅 Top 50 in an overnight coding challenge among 1,000 participants.
+- 💡 Participated in multiple online hackathons.
+- 🚀 Recognized among top performers in an online coding problem-solving event (2025).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathyanarayananpremkumar/sathyanarayananpremkumar/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sathyanarayananpremkumar/sathyanarayananpremkumar/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/sathyanarayananpremkumar/sathyanarayananpremkumar/output/github-snake.svg" />
-</picture>
-
-</div>  
-
----
-
-##  GitHub Trophies
+## 🌐 Connect With Me
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=sathyanarayananpremkumar&theme=darkhub&no-frame=true&row=1&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+<a href="https://github.com/sathyanarayananpremkumar">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-##  Currently Learning  
-- Advanced React patterns and state management
-- Backend integration with Firebase & MongoDB
-- Advanced Data Structures & Algorithms
-- Problem Solving techniques and optimization
-- Full-Stack Development best practices
-
----
-
-##  Connect with Me  
-<p align="left">
-  <a href="https://github.com/sathyanarayananpremkumar"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/sathyanarayananpremkumar/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:sa1hya0707@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>  
-
----
-
 <div align="center">
 
-###  Fun Fact
-*"In the vast universe of code, every problem is just a star waiting to be discovered!"*
+### ✨ Thanks for visiting my profile!
 
-**⭐ From [sathyanarayananpremkumar](https://github.com/sathyanarayananpremkumar)**
+**Let's connect, collaborate and build something meaningful.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:6B8DD6&height=100&section=footer" width="100%" />
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
