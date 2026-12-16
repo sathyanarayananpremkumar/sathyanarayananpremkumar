@@ -58,15 +58,26 @@ A task management application built while exploring backend development and Spri
 
 ## 📊 GitHub Statistics
 
-<div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sathyanarayananpremkumar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<h2 align="center">☠️ DOOMSDAY — CONTRIBUTION HUNT</h2>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sathyanarayananpremkumar&layout=compact&theme=tokyonight&hide_border=true" />
+<p align="center">
+  <i>365 Days. One Mission. No Zero Days.</i>
+</p>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=sathyanarayananpremkumar&theme=tokyonight&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/sathyanarayananpremkumar/sathyanarayananpremkumar/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/sathyanarayananpremkumar/sathyanarayananpremkumar/output/github-snake.svg">
+  <img alt="Doomsday Contribution Snake"
+    src="https://raw.githubusercontent.com/sathyanarayananpremkumar/sathyanarayananpremkumar/output/github-snake.svg">
+</picture>
 
-</div>
+<p align="center">
+  <b>🐍 EAT. CODE. REPEAT.</b>
+</p>
+
 
 ## 📈 Contribution Graph
 
