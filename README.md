@@ -78,15 +78,6 @@ A task management application built while exploring backend development and Spri
   <b>🐍 EAT. CODE. REPEAT.</b>
 </p>
 
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sathyanarayananpremkumar&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
 ## 🏆 Certifications
 
 - NVIDIA – Fundamentals of Deep Learning
