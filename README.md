@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:6B8DD6&height=200&section=header&text=Sathya%20NarayananP&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:6B8DD6&height=200&section=header&text=Sathya%20Narayanan P&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=16" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B7CF6&center=true&vCenter=true&width=650&lines=Hey+there!+Welcome+to+my+GitHub+%F0%9F%91%8B;Building+ideas+into+real+applications;Learning+Java+and+Backend+Development;Always+exploring+something+new+%F0%9F%9A%80" alt="Typing SVG" />
 
