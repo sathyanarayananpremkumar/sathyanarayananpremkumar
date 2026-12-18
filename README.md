@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Sathya Narayanan**, a Computer Science and Engineering student passionate about building software and solving real-world problems.
+Hi! I'm **Sathya Narayanan P**, a Computer Science and Engineering student passionate about building software and solving real-world problems.
 
 - 🎓 Computer Science & Engineering student.
 - 💻 Interested in Java, Backend Development and Full Stack Development.
